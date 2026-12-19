@@ -1,0 +1,42 @@
+{
+  "username": "AsmithaBisoi",
+  "name": "Asmitha Bisoi",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Aspiring Software Developer",
+    "MCA Graduate",
+    "Exploring Generative AI & LLMs"
+  ],
+  "chips": [
+    "Kakinada, India",
+    "Python",
+    "Generative AI"
+  ],
+  "headlines": [
+    "Building my skills in Python and Generative AI.",
+    "Exploring RAG, LangChain and Large Language Models.",
+    "Learning by building practical AI projects."
+  ],
+  "about": "MCA graduate and aspiring software developer interested in Python, Generative AI and Large Language Models. I enjoy learning new technologies and building practical projects while exploring AI, NLP and LLM applications.",
+  "now": "Exploring RAG, LangChain and LLM applications.",
+  "links": [],
+  "work_subtitle": "My learning journey and projects",
+  "projects": [
+    {
+      "repo": "Generative-AI-LLM-Internship",
+      "description": "Hands-on learning and projects covering Generative AI, LLMs and prompt engineering.",
+      "language": "Jupyter Notebook",
+      "language_color": "#DA5B0B"
+    }
+  ],
+  "tools": [
+    "py",
+    "django",
+    "mysql",
+    "postgres",
+    "html",
+    "css",
+    "js",
+    "git"
+  ]
+}
